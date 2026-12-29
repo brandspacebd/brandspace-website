@@ -47,6 +47,9 @@
   },
   {
     "id": 10,
-    "name": "Tumi"
+    "name": "Tumi",
+    "designation": "ja kori tai",
+    "text": "khai dai ghumai",
+    "thumb": "/uploads/pages/tuhin-1.png"
   }
 ]
