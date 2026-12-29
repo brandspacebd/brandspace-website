@@ -47,5 +47,12 @@
     "designation": "Advisor Business Development",
     "text": "Khai dai ghumai",
     "thumb": "/uploads/pages/tuhin-1.png"
+  },
+  {
+    "id": 10,
+    "name": "Apurbo",
+    "designation": "Client Service",
+    "text": "ami sob pari",
+    "thumb": "/uploads/pages/apurbo.png"
   }
 ]
