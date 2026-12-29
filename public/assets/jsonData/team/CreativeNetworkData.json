@@ -1,37 +1,23 @@
 [
   {
-    "id": 101,
-    "name": "Elena Rostova",
-    "designation": "CGI & Spatial Art Director",
-    "text": "Specializing in hyper-realistic 3D environmental staging, architectural visualization, and dimensional motion for international brand campaigns.",
-    "thumb": "/uploads/nosib.png"
-  },
-  {
-    "id": 102,
-    "name": "Marcus Vance",
-    "designation": "Generative Media & AI Pipeline Director",
-    "text": "Pioneering commercial generative visual workflows, custom latent models, and synthetic production pipelines for high-velocity creative teams.",
-    "thumb": "/uploads/tuhin-2.png"
-  },
-  {
     "id": 103,
-    "name": "Kaito Tanaka",
-    "designation": "Motion Systems & Interactive Visualist",
-    "text": "Crafting fluid brand motion identities, experiential kinetic design, and interactive web installations blending code and aesthetics.",
-    "thumb": "/uploads/oloshmk.png"
+    "name": "Olosh MK Mostafa",
+    "designation": "Senior 3D Product Designer & 3D Artist",
+    "text": "12+ years of experience in 3D Product Design, Industrial Design, Product Concept Development, Mold-Ready 3D Modeling, Packaging Design, and Photorealistic CGI Rendering.",
+    "thumb": "/uploads/pages/Oloshmk.png"
   },
   {
     "id": 104,
-    "name": "Nadia O'Connor",
-    "designation": "Commercial Sound Architect & Audio Director",
-    "text": "Designing bespoke sonic brand identities, spatial audio environments, and dynamic acoustic scores for experiential digital media.",
-    "thumb": "/uploads/tuhin-friend-2.png"
+    "name": "Fakhrul Hasan Tuhin",
+    "designation": "3D artist, product modular, event designer.",
+    "text": "3D Designer, you will create innovative design concepts for events, exhibitions, and brand activations, ensuring visually engaging and functional executions.",
+    "thumb": "/uploads/pages/Tuhin-Friend.png"
   },
   {
     "id": 105,
-    "name": "Zayn Al-Mansoor",
-    "designation": "Editorial Type Designer & Brand Systems",
+    "name": "Md Shahriar Bin Jahangir",
+    "designation": "Associate Art Director, Digital Strategist.",
     "text": "Creating bespoke multi-script typography, custom brand letterforms, and high-precision typographic design systems for global brands.",
-    "thumb": "/uploads/jibon-2.png"
+    "thumb": "/uploads/pages/Jibon.png"
   }
 ]
