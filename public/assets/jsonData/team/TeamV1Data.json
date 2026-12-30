@@ -51,8 +51,15 @@
   {
     "id": 10,
     "name": "Apurbo",
-    "designation": "Client Service",
-    "text": "ami sob pari",
+    "designation": "Client Service Manager",
+    "text": "A Client Service Manager leads client relationships, oversees service teams, and bridges customers with internal sales, operations, and delivery teams to hit retention, satisfaction, and revenue goals.",
     "thumb": "/uploads/pages/apurbo.png"
+  },
+  {
+    "id": 11,
+    "name": "One Man Army",
+    "designation": " Client Service & Business Development",
+    "text": "A Client Service & Business Development role bridges keeping current clients happy and bringing in new revenue-combining account care, project coordination, prospecting, and deal-closing.",
+    "thumb": "/uploads/pages/Tuhin-Friend.png"
   }
 ]
